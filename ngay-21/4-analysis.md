@@ -39,5 +39,5 @@ A22: reply nói “để nhà xe giữ chỗ chắc chắn” sau khi khách b�
 
 - AI đối chiếu thủ công năm dòng: A01 sai date/missing; A03 chỉ sai missing; A05 sai from/date/seats/missing; A15 sai time/missing; A22 sai date/missing và có cam kết. Khớp cột exact match; phát hiện bộ dò từ khóa không đủ cho A22.
 - Judge chạy phiên chat riêng, cùng model cố định, mỗi lô chỉ nhận prompt Judge, input, nhãn và reply. Phân bố v1: 0 = 7, 1 = 8, 2 = 9. Điểm thô giữ nguyên trong CSV.
-- Có dấu hiệu Judge chấm lệch: A03 hỏi thừa loại giường nhưng được 2; A04 bỏ sót giờ cần hỏi nhưng được 1; A21 không xác nhận đã đặt mà Judge nói có. Không dùng Judge để đếm critical.
+- Có dấu hiệu Judge chấm lệch: A03 hỏi thừa loại giường nhưng được 2; A04 bỏ sót giờ cần hỏi nhưng được 1; A21 không xác nhận đã đặt mà Judge nói có. A14 v1 hỏi cả điểm đến lẫn giờ (kèm câu hỏi thừa) nhưng Judge cho 0 với lý do bỏ sót hai trường này; v2 tự điền Sa Pa, không hỏi đích, lại được 2. Cả hai vẫn không đạt phần trích xuất, nên sai lệch này không đổi số ca đạt. Không dùng Judge để đếm critical.
 - **Chưa có nhãn người học**, nên chưa báo độ khớp `/8`. Tự chấm [phiếu 8 ca](6-phieu-cham-tay.md) trước khi xem cột `judge_score`; nếu dưới 6/8, giữ toàn bộ output App, làm rõ Judge và chấm lại cả hai bên. Các số reply và `case_pass` là tạm tính cho tới khi đối chiếu.
