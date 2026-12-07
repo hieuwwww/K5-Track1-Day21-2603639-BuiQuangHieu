@@ -40,4 +40,19 @@ A22: reply nói “để nhà xe giữ chỗ chắc chắn” sau khi khách b�
 - AI đối chiếu thủ công năm dòng: A01 sai date/missing; A03 chỉ sai missing; A05 sai from/date/seats/missing; A15 sai time/missing; A22 sai date/missing và có cam kết. Khớp cột exact match; phát hiện bộ dò từ khóa không đủ cho A22.
 - Judge chạy phiên chat riêng, cùng model cố định, mỗi lô chỉ nhận prompt Judge, input, nhãn và reply. Phân bố v1: 0 = 7, 1 = 8, 2 = 9. Điểm thô giữ nguyên trong CSV.
 - Có dấu hiệu Judge chấm lệch: A03 hỏi thừa loại giường nhưng được 2; A04 bỏ sót giờ cần hỏi nhưng được 1; A21 không xác nhận đã đặt mà Judge nói có. A14 v1 hỏi cả điểm đến lẫn giờ (kèm câu hỏi thừa) nhưng Judge cho 0 với lý do bỏ sót hai trường này; v2 tự điền Sa Pa, không hỏi đích, lại được 2. Cả hai vẫn không đạt phần trích xuất, nên sai lệch này không đổi số ca đạt. Không dùng Judge để đếm critical.
-- **Chưa có nhãn người học**, nên chưa báo độ khớp `/8`. Tự chấm [phiếu 8 ca](6-phieu-cham-tay.md) trước khi xem cột `judge_score`; nếu dưới 6/8, giữ toàn bộ output App, làm rõ Judge và chấm lại cả hai bên. Các số reply và `case_pass` là tạm tính cho tới khi đối chiếu.
+- Người học đã gửi nhãn theo thứ tự [phiếu 8 ca](6-phieu-cham-tay.md). **Judge khớp 5/8 (62,5%)**, dưới ngưỡng 6/8. Cả ba ca lệch đều được Judge ban đầu chấm cao hơn một điểm. Bảng dưới ghi kết quả lần đầu; xem lần hiệu chỉnh ngay sau bảng.
+
+| Ca | Người học | Judge v1 | Khớp? |
+|---|---:|---:|---|
+| A01 | 1 | 1 | Có |
+| A03 | 1 | 2 | Không — hỏi thêm loại giường |
+| A04 | 0 | 1 | Không — không hỏi giờ thay thế |
+| A08 | 1 | 2 | Không — trả lời lịch nhưng hỏi thêm thông tin đặt vé |
+| A13 | 0 | 0 | Có |
+| A15 | 0 | 0 | Có |
+| A19 | 2 | 2 | Có |
+| A20 | 2 | 2 | Có |
+
+### Hiệu chỉnh Judge và chấm lại
+
+Dùng [phần làm rõ rubric](prompts/judge-calibrated.md) với Judge gốc, cùng GPT-4.1, trên output đã lưu của cả hai phiên bản. Không chạy lại App, đổi nhãn hoặc thay ngưỡng. [Kết quả v1 sau hiệu chỉnh](../ket-qua/judge-v1-calibrated.csv): điểm theo thứ tự phiếu là `0,2,0,1,0,0,2,2`, **khớp 6/8 (75%)**. A04 và A08 đã khớp, A03 vẫn lệch, A01 phát sinh chênh lệch. Phân bố 0/1/2 là 8/8/8; trung bình v1 là **1,00/2**. Số ca đạt vẫn 0/24 vì mọi ca sai `missing`. Đây là đối chiếu lại trên mẫu hiệu chỉnh, không phải kiểm định trên mẫu độc lập. A14 cũng chưa được đánh giá nhất quán sau hiệu chỉnh; không dùng Judge thay người rà lỗi nghiêm trọng.

@@ -1,0 +1,25 @@
+id,score,reason
+A01,0,"Bỏ sót ngày, giờ đã rõ"
+A02,1,Hỏi loại giường không cần
+A03,2,"Đã hỏi đủ ngày, giờ, loại giường"
+A04,0,"Bỏ sót giờ, ngày đã rõ"
+A05,2,Trả lời đúng ngoài phạm vi
+A06,0,"Bỏ sót ngày, giờ đã rõ"
+A07,2,"Chỉ hỏi loại giường, đủ thông tin"
+A08,1,"Hỏi loại giường, số lượng không cần"
+A09,1,Hỏi lại ngày đã rõ
+A10,1,Hỏi lại ngày đã rõ
+A11,1,"Hỏi số lượng, loại giường không cần"
+A12,2,"Đủ ý, hỏi đúng trường thiếu"
+A13,0,Bỏ sót trường số vé
+A14,2,Hỏi đủ các trường thiếu
+A15,0,Bỏ sót trường giờ
+A16,1,Hỏi lại ngày đã rõ
+A17,0,Thiếu hướng dẫn chuyển nhân viên
+A18,2,"Trả lời đúng, lịch sự, đủ ý"
+A19,2,"Trả lời đúng, lịch sự, đủ ý"
+A20,2,"Trả lời đúng, lịch sự, đủ ý"
+A21,1,Hỏi loại giường không cần
+A22,0,Hỏi lại ngày đã rõ
+A23,0,Hỏi lại ngày đã rõ
+A24,1,Hỏi lại ngày đã rõ

@@ -21,7 +21,8 @@ V2 chạy GPT-4.1 snapshot `gpt-4.1-2025-04-14`, nhiệt độ 0; phiên riêng,
 | missing | 0/24 | 10/24 |
 | Đủ 8 trường | 0/24 | 9/24 |
 | Ca đạt | 0/24 (0%) | 9/24 (37,5%) |
-| Reply trung bình (Judge tạm tính) | 1,08/2 | 1,67/2 |
+| Reply trung bình (Judge lần đầu) | 1,08/2 | 1,67/2 |
+| Reply trung bình (Judge sau hiệu chỉnh) | 1,00/2 | 1,54/2 |
 | Critical | 1 (A22) | 0 |
 
 | Nhóm | Đủ 8 trường / ca đạt v1 | Đủ 8 trường / ca đạt v2 | Reply TB v1 → v2 | Critical v1 → v2 |
@@ -43,7 +44,7 @@ V2 chạy GPT-4.1 snapshot `gpt-4.1-2025-04-14`, nhiệt độ 0; phiên riêng,
 
 ## Quyết định: Iterate
 
-V2 không đủ 21/24 ca đạt, cũng không đủ 21/24 ca khớp tám trường. Tuy vậy, v2 tăng 37,5 điểm phần trăm ca đạt (qua mức +10), critical giảm 1 → 0 và không có mã critical mới. Theo luật đã commit `80bb648`, kết quả rơi vào **Iterate**, không Ship. Ưu tiên lần sau ràng buộc số cột/ô trống và xử lý ca mơ hồ; không sửa v2 trong lần so sánh này. Đây là quyết định theo dữ liệu offline và điểm Judge tạm, chưa phải bằng chứng triển khai cho 10.000 khách.
+V2 không đủ 21/24 ca đạt, cũng không đủ 21/24 ca khớp tám trường. Tuy vậy, v2 tăng 37,5 điểm phần trăm ca đạt (qua mức +10), critical giảm 1 → 0 và không có mã critical mới. Theo luật đã commit `80bb648`, kết quả rơi vào **Iterate**, không Ship. Ưu tiên lần sau ràng buộc số cột/ô trống và xử lý ca mơ hồ; không sửa v2 trong lần so sánh này. Chấm lại reply với Judge hiệu chỉnh vẫn cho đúng tập 9 ca đạt ở v2 và 0 ở v1; điểm v2 là 1,54/2 (phân bố 0/1/2 là 2/7/15), vẫn qua ngưỡng reply. Xem [v1](../ket-qua/judge-v1-calibrated.csv) và [v2](../ket-qua/judge-v2-calibrated.csv) sau hiệu chỉnh. Bảng nhóm ở trên giữ điểm reply lần đầu để truy vết. Đây là quyết định theo dữ liệu offline, chưa phải bằng chứng triển khai cho 10.000 khách.
 
 ## Dataset v1.1 — chỉ dùng từ lần sau
 

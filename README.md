@@ -95,8 +95,8 @@ Bài làm: [Task](ngay-21/1-task.md) · [Dataset](ngay-21/2-dataset.csv) · [So�
 
 ## Ba dòng trả lời sếp
 
-- [V1](ket-qua/v1.csv): **0/24 ca đạt**, reply 1,08/2, 1 lỗi nghiêm trọng.
-- [V2](ket-qua/v2.csv): **9/24 ca đạt (37,5%)**, reply 1,67/2, 0 lỗi nghiêm trọng.
+- [V1](ket-qua/v1.csv): **0/24 ca đạt**, reply sau hiệu chỉnh 1,00/2, 1 lỗi nghiêm trọng.
+- [V2](ket-qua/v2.csv): **9/24 ca đạt (37,5%)**, reply sau hiệu chỉnh 1,54/2, 0 lỗi nghiêm trọng.
 - **Iterate:** tăng 37,5 điểm phần trăm, không thêm lỗi nghiêm trọng, nhưng còn xa ngưỡng 85%; ưu tiên sửa lỗi thiếu cột và suy diễn ca mơ hồ.
 
-Điểm reply do Judge chấm, còn chờ [đối chiếu 8 nhãn người học](ngay-21/6-phieu-cham-tay.md) và [soát chéo 5 ca với bạn cùng lớp](ngay-21/2-dataset-review.md). Hai ca dataset v1.1 không tính trong lượt so sánh.
+Judge tăng từ [5/8 lên 6/8 nhãn khớp](ngay-21/4-analysis.md) sau hiệu chỉnh trên cùng mẫu. [Soát chéo dataset](ngay-21/2-dataset-review.md): 4/4 ca do bạn cùng bàn đối chiếu đều khớp; A10 do AI kiểm bổ sung, không tính là soát chéo độc lập. Hai ca dataset v1.1 không tính trong lượt so sánh.

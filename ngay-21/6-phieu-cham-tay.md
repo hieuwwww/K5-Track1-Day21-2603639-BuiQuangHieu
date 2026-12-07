@@ -1,4 +1,6 @@
-# Phiếu chấm tay v1 — chưa có nhãn người học
+# Phiếu chấm tay v1
+
+Điểm người học gửi theo thứ tự các hàng: **1, 1, 0, 1, 0, 0, 2, 2**. Xem [bảng đối chiếu](4-analysis.md#đối-chiếu-grader-và-judge).
 
 Đọc tiêu chí Reply trong [rubric](3-rubric.md) và đặc tả. Tự điền điểm 0–2 trước khi mở `ket-qua/v1.csv` hoặc xem điểm Judge. Mẫu có đủ reply trả lời lịch/ngoài phạm vi, hỏi thêm và bỏ sót trường bắt buộc.
 
