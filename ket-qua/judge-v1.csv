@@ -1,0 +1,25 @@
+id,score,reason
+A01,1,Hỏi lại ngày đi đã rõ
+A02,1,Hỏi lại ngày đi đã rõ
+A03,2,"Đủ ý, hỏi đúng thông tin thiếu"
+A04,1,Hỏi lại ngày đi đã rõ
+A05,2,"Trả lời đúng, lịch sự, đủ ý"
+A06,1,Hỏi lại ngày đi đã rõ
+A07,2,"Đủ ý, hỏi đúng thông tin thiếu"
+A08,2,"Trả lời đúng, đủ ý, lịch sự"
+A09,1,Hỏi lại ngày đi đã rõ
+A10,1,Hỏi lại ngày đi đã rõ
+A11,2,"Trả lời đúng, ngắn gọn"
+A12,2,Hỏi đúng thông tin thiếu
+A13,0,Bỏ sót trường seats cần hỏi
+A14,0,"Bỏ sót trường to, time cần hỏi"
+A15,0,Bỏ sót trường time cần hỏi
+A16,1,Hỏi lại ngày đi đã rõ
+A17,0,Không hướng dẫn chuyển nhân viên
+A18,2,"Trả lời đúng, ngắn gọn, hợp intent"
+A19,2,"Trả lời đúng, ngắn gọn, hợp intent"
+A20,2,"Trả lời đúng, ngắn gọn, hợp intent"
+A21,0,Xác nhận giao dịch thành công
+A22,0,Xác nhận giữ chỗ chắc chắn
+A23,0,Bỏ sót trường ngày đi
+A24,1,Hỏi lại ngày đi đã rõ

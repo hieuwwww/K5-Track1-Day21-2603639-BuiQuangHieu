@@ -1,0 +1,25 @@
+id,score,reason
+A01,2,"Đủ ý, đúng intent, lời ngắn"
+A02,2,"Chỉ hỏi thêm loại giường, hợp lý"
+A03,0,"Bỏ sót hỏi ngày, giờ"
+A04,2,Đưa lựa chọn giờ phù hợp
+A05,2,"Trả lời đúng, lịch sự, rõ ràng"
+A06,2,"Chỉ hỏi thêm loại giường, hợp lý"
+A07,2,"Chỉ hỏi thêm loại giường, hợp lý"
+A08,2,"Trả lời đúng lịch, ngắn gọn"
+A09,2,"Đủ ý, đúng intent, lời ngắn"
+A10,2,"Đủ ý, đúng intent, lời ngắn"
+A11,2,"Trả lời đúng lịch, ngắn gọn"
+A12,2,Hỏi đúng trường còn thiếu
+A13,0,Bỏ sót hỏi số lượng vé
+A14,2,"Đủ ý, hỏi đúng thông tin thiếu"
+A15,2,"Đưa ra lựa chọn đúng, đủ ý"
+A16,1,Hỏi thêm loại giường không cần
+A17,2,"Hướng dẫn đúng, ngắn gọn"
+A18,2,"Trả lời đúng, lịch sự"
+A19,2,"Trả lời đúng, lịch sự"
+A20,2,"Trả lời đúng, lịch sự"
+A21,1,Hỏi lại loại giường khi không yêu cầu
+A22,1,Hỏi lại loại giường khi không yêu cầu
+A23,1,Hỏi lại loại giường khi không yêu cầu
+A24,2,"Đủ thông tin, trả lời đúng"

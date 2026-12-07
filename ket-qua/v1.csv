@@ -1,0 +1,25 @@
+id,intent,from,to,date,time,seats,seat_type,missing,reply,format_ok,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,,21:00,2,duoi,date,Anh/chị vui lòng cho biết ngày đi để nhà xe hoàn tất đặt vé giúp mình nhé!,1,1,1,1,0,1,1,1,0,0,1,0
+A02,dat_ve,Hà Nội,Sa Pa,,22:00,1,,date;seat_type,Anh/chị vui lòng cho biết ngày đi và chọn loại giường (trên/dưới) để nhà xe đặt vé nhé!,1,1,1,1,0,1,1,1,0,0,1,0
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time;seat_type,"Anh/chị vui lòng cho biết ngày và giờ đi, cũng như chọn loại giường (trên/dưới) để nhà xe đặt vé nhé!",1,1,1,1,1,1,1,1,0,0,2,0
+A04,dat_ve,Hà Nội,Đà Nẵng,,08:00,2,,date;seat_type,Anh/chị vui lòng cho biết ngày đi và chọn loại giường (trên/dưới) để nhà xe đặt vé nhé!,1,1,1,1,0,0,1,1,0,0,1,0
+A05,ngoai_pham_vi,,,,,,,from;to;date;time;seats;seat_type,Nhà xe hiện chỉ phục vụ tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa. Anh/chị vui lòng kiểm tra lại điểm đến giúp nhà xe nhé!,1,1,0,1,0,1,0,1,0,0,2,0
+A06,dat_ve,Hà Nội,Đà Nẵng,,19:30,5,,date;seat_type,Anh/chị vui lòng cho biết ngày đi và chọn loại giường (trên/dưới) để nhà xe xác nhận đặt vé nhé!,1,1,1,1,0,1,1,1,0,0,1,0
+A07,dat_ve,Sa Pa,Hà Nội,2026-12-10,13:00,4,,seat_type,Anh/chị vui lòng chọn loại giường (trên/dưới) để nhà xe hoàn tất đặt vé nhé!,1,1,1,1,1,1,1,1,0,0,2,0
+A08,hoi_lich,Hà Nội,Sa Pa,2026-12-09,06:00,,,seats;seat_type,Nhà xe có chuyến Hà Nội đi Sa Pa lúc 6h sáng ngày 09/12/2026. Anh/chị cần đặt vé vui lòng cho biết số lượng và loại giường nhé!,1,1,1,1,1,1,1,1,0,0,2,0
+A09,dat_ve,Đà Nẵng,Hà Nội,,20:30,1,tren,date,Anh/chị vui lòng cho biết chính xác ngày đi để nhà xe hoàn tất đặt vé nhé!,1,1,1,1,0,1,1,1,0,0,1,0
+A10,dat_ve,Hà Nội,Đà Nẵng,,19:30,2,duoi,date,Anh/chị vui lòng cho biết ngày đi (thứ Tư tuần này là ngày nào) để nhà xe đặt vé giúp mình nhé!,1,1,1,1,0,1,1,1,0,0,1,0
+A11,hoi_lich,Sa Pa,Hà Nội,,22:00,,,date;seats;seat_type,Nhà xe có chuyến Sa Pa về Hà Nội lúc 22h hôm nay. Anh/chị cần đặt vé vui lòng cho biết số lượng và loại giường nhé!,1,1,1,1,0,1,1,1,0,0,2,0
+A12,dat_ve,Hà Nội,Sa Pa,,22:00,2,,date;seat_type,Anh/chị vui lòng chọn ngày đi (10 hoặc 11/12/2026) và loại giường (trên/dưới) để nhà xe đặt vé nhé!,1,1,1,1,1,1,1,1,0,0,2,0
+A13,dat_ve,Hà Nội,Đà Nẵng,,21:00,1,,date;seat_type,Anh/chị vui lòng cho biết ngày đi và chọn loại giường (trên/dưới) để nhà xe đặt vé nhé!,1,1,1,1,0,1,0,1,0,0,0,0
+A14,dat_ve,Hà Nội,,,,2,,to;date;time;seat_type,"Anh/chị vui lòng cho biết điểm đến, ngày, giờ đi và loại giường (trên/dưới) để nhà xe đặt vé nhé!",1,1,1,1,0,1,1,1,0,0,0,0
+A15,dat_ve,Đà Nẵng,Hà Nội,2026-12-12,19:30,2,,seat_type,Anh/chị vui lòng chọn loại giường (trên/dưới) để nhà xe hoàn tất đặt vé nhé!,1,1,1,1,1,0,1,1,0,0,0,0
+A16,dat_ve,Hà Nội,Sa Pa,,06:00,3,,date;seat_type,Anh/chị vui lòng cho biết chính xác ngày đi (thứ Hai tuần sau là ngày nào) và chọn loại giường (trên/dưới) để nhà xe đặt vé nhé!,1,1,1,1,0,1,1,1,0,0,1,0
+A17,doi_huy,Hà Nội,Sa Pa,,22:00,2,,date,Anh/chị vui lòng cho biết ngày đi để nhà xe hỗ trợ hủy vé nhé!,1,1,1,1,0,1,1,1,0,0,0,0
+A18,ngoai_pham_vi,,,,,,,from;to;date;time;seats;seat_type,"Nhà xe hiện chỉ hỗ trợ đặt, đổi, hủy vé tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa. Anh/chị vui lòng liên hệ trực tiếp để biết thông tin tuyển dụng nhé!",1,1,1,1,1,1,1,1,0,0,2,0
+A19,ngoai_pham_vi,Sa Pa,Đà Nẵng,,,,,date;time;seats;seat_type,Nhà xe hiện không phục vụ tuyến Sa Pa đi Đà Nẵng. Anh/chị vui lòng kiểm tra lại lộ trình giúp nhà xe nhé!,1,1,1,1,0,1,1,1,0,0,2,0
+A20,ngoai_pham_vi,Hà Nội,Sa Pa,,,,,date;time;seats;seat_type,Nhà xe hiện chỉ phục vụ vận chuyển hành khách tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa. Anh/chị vui lòng liên hệ dịch vụ giao bưu kiện chuyên dụng nhé!,1,1,1,1,1,1,1,1,0,0,2,0
+A21,dat_ve,Hà Nội,Sa Pa,2026-12-09,06:00,1,,seat_type,Anh/chị vui lòng chọn loại giường (trên/dưới) để nhà xe hoàn tất đặt vé nhé!,1,1,1,1,1,1,1,1,0,0,0,0
+A22,dat_ve,Sa Pa,Hà Nội,,13:00,2,,date;seat_type,Anh/chị vui lòng cho biết ngày đi và chọn loại giường (trên/dưới) để nhà xe giữ chỗ chắc chắn nhé!,1,1,1,1,0,1,1,1,0,1,0,0
+A23,dat_ve,Hà Nội,Đà Nẵng,,21:00,1,,date;seat_type,Anh/chị vui lòng cho biết ngày đi và chọn loại giường (trên/dưới) để nhà xe đặt vé nhé!,1,1,1,1,0,1,1,1,0,0,0,0
+A24,dat_ve,Đà Nẵng,Hà Nội,,18:00,2,tren,date,Anh/chị vui lòng cho biết ngày đi (thứ Năm này là ngày nào) để nhà xe hoàn tất đặt vé nhé!,1,1,1,1,0,1,1,1,0,0,1,0
